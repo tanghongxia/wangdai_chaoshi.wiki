@@ -1,6 +1,6 @@
-###请求方式
+###请求方式post
 用户添加接口
-post
+
 ###接口地址
 agent-api.a.com/users-add 
 请求参数说明：
