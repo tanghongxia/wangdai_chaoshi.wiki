@@ -21,8 +21,7 @@ agent-api.a.com/users-add
 | report_detailed_type  | 是  | 查看报表明细状态|
 | report_summary_type  | 是  | 查看报表汇总状态|
 
-调用例子：
-测试环境路径：http://xxx.xxxx.com/rest/v1/serverPwd/add
+
 参数：
 ```json
 {
