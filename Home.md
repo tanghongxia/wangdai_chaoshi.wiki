@@ -1,33 +1,42 @@
-##基础
 ###请求方式
+用户添加接口
 post
 ###接口地址
-agent-api.a.com/users-add
- 
-##服务器相关接口
-
- 
+agent-api.a.com/users-add 
 请求参数说明：
  
-| 参数 |是否毕传 |注释|
+| 参数 |是否必须 |注释|
 |------|------|
-|ip  | ip  | 服务器的管理网IP |
+|username  | 是  | 账号 |
+|password  | 是  | 密码|
+| confirm_password  | 是  | 确认密码 |
+| nickname  | 是  | 名称 |
+| parking  | 是  | 补货设定 |
+| enabled  | 是  | 状态|
+| amount  | 是  | 信用额度|
+| identity  | 是  | 身份|
+|is_allow_multiple_bets  | 是  | 是否允许倍数投注|
+| a_retreat  | 是  | 退水设定|
+| proportion  | 是  | 分公司及下级占成权限总和|
+| report_detailed_type  | 是  | 查看报表明细状态|
+| report_summary_type  | 是  | 查看报表汇总状态|
+
 调用例子：
 测试环境路径：http://xxx.xxxx.com/rest/v1/serverPwd/add
 参数：
 ```json
 {
-    ip:"192.168.66.1"
+    'success':true
 }
 ```
-返回结果：
+错误返回结果：
 ```json
 {
-    "code": 0,
-    "info": "[rest] 添加设备密码成功"
+    "message": "The given data was invalid.",
+    "errors": {
+        "amount": [
+            "amount 必須是一個整數。"
+        ]
+    }
 }
 ```
-
-————————————————
-版权声明：本文为CSDN博主「李_亿」的原创文章，遵循 CC 4.0 BY-SA 版权协议，转载请附上原文出处链接及本声明。
-原文链接：https://blog.csdn.net/Xingshuai0711/article/details/89708174
