@@ -6,7 +6,7 @@ agent-api.a.com/users-add
 请求参数说明：
  
 | 参数 |是否必须 |注释|
-|------|------|
+|------|------|------|
 |username  | 是  | 账号 |
 |password  | 是  | 密码|
 | confirm_password  | 是  | 确认密码 |
